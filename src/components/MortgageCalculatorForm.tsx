@@ -48,7 +48,7 @@ export function MortgageCalculatorForm({onClearAll} : {onClearAll: () => void}) 
                 md:flex-row md:justify-between md:items-center
             '
             >
-            <h1 className='text-Heading font-Bold text-Neutral-Slate-900'>Morgage Calculator</h1>
+            <h1 className='text-Heading font-Bold text-Neutral-Slate-900'>Mortgage Calculator</h1>
             <button
                 className='w-fit text-p underline underline-offset-2 focus:outline-none focus:text-Neutral-Slate-900 focus:decoration-2'
                 type='button'
