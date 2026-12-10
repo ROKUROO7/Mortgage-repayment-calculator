@@ -19,7 +19,7 @@ export function NumberField({label, span, spanPosition, maxCharacterLength, plac
                 <span 
                     className={`
                         flex flex-row border rounded-md outline-Neutral-Slate-700 cursor-pointer focus-within:outline transition-[border-color] duration-300
-                        ${error ? "border-Primary-Red" : "border-Neutral-Slate-500"}
+                        ${error ? "border-Primary-Red outline-Primary-Red" : "border-Neutral-Slate-500"}
                     `}
                 >
                     <span 
