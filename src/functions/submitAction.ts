@@ -21,7 +21,7 @@ export interface SubmitState {
     values?: ValueType;
 }
 
-export function submitAction(previousState: SubmitState | null, formData: FormData): SubmitState {
+export function submitAction(_previousState: SubmitState | null, formData: FormData): SubmitState {
     const getData = ["MortgageAmount", "MortgageTerm", "InterestRate", "MortgageType"]
 
     const recivedValues: Record<string, FormDataEntryValue | null>  = {}
