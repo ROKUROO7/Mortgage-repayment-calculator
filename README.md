@@ -37,7 +37,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
+- Solution URL: [Solution](https://www.frontendmentor.io/solutions/mortgage-repayment-calculator-with-useactionstate-8YJwO9SbEB)
 - Live Site URL: [Mortgage Repayment Calculator](https://rokuroo7.github.io/Mortgage-repayment-calculator/)
 
 ## My process
@@ -141,6 +141,18 @@ const [state, formAction, isPending] = useActionState(submitAction, null) // nul
 // we pass the formAction as a action value for a form.
 // isPending returns a boolean. which is used for checking the forms submit state.
 
+```
+
+To prevent multiple edge case scenarious like the the result reaching javascripts safe integer limit. I had to 
+  - limit the Mortgage amount to 10 whole digits with 2 decimal places.
+  - setting interset range to 0 - 50
+  - year range to  1 - 100
+
+
+Also have to use number.EPSILON to prevent calculation from losing accuracy and to limit the result to 2 decimal number.
+
+```ts
+  Math.round((no * 100) + Number.EPSILON) / 100
 ```
 
 ### Continued development

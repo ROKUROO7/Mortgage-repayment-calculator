@@ -33,7 +33,7 @@ export function Results({value, headingRef}: ResultsValueType) {
             "
         >
             <h2 
-                className="text-Heading font-Bold text-Neutral-Slate-100"
+                className="text-Heading font-Bold text-Neutral-Slate-100 focus:outline-none"
                 ref={headingRef}
                 tabIndex={-1}
             >Your results</h2>
